@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="AutoCAD" ProductType="Application"
+ Name="ACRU Palettes 2027" AppVersion="1.3.0" Description="Русские палитры и начальный экран" Author="ACRU Local"
+ ProductCode="{A984B36A-3E11-4198-8C31-F7FE39F0446A}" UpgradeCode="{0D3B4D2B-5661-4291-BAB0-2B2C678F8247}">
+ <CompanyDetails Name="ACRU Local"/>
+ <Components Description="AutoCAD 2027 for Mac">
+  <RuntimeRequirements OS="MacOS" Platform="AutoCAD" SeriesMin="R26.0" SeriesMax="R26.0"/>
+  <ComponentEntry AppName="ACRUPalettes" AppType="Arx" Version="1.3.0" ModuleName="./Contents/MacOS/ACRUPalettes.bundle"
+    AppDescription="Русские палитры и начальный экран" LoadOnAutoCADStartup="False" LoadOnAppearance="False"/>
+ </Components>
+</ApplicationPackage>

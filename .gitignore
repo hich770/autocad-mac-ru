@@ -1,0 +1,16 @@
+.DS_Store
+/Build/
+/Release/
+**/build.*/
+**/TestProfiles/
+*.dmg
+*.zip
+*.app/
+*.bundle/
+*.dSYM/
+*.p12
+*.p8
+*.key
+*.pem
+.env
+.env.*
